@@ -1,0 +1,47 @@
+header {
+    background-color: orange;
+}
+title {
+    color: red;
+}
+footer {
+    background-color: yellow;
+}
+
+#page-header {
+    background-color: purple;
+    padding: 15px
+}
+#recipe-title {
+    color: green;
+    text-align: center;
+}
+#page-footer {
+    border-top: 2px blue;
+    color: pink;
+}
+.essential {
+    color: light red;
+}
+
+.important {
+    background-color: light green;
+    padding: 2px dark blue;
+}
+
+
+.note {
+    border: 2px black;
+}
+
+.warning {
+    color: red;
+}
+
+#ingredients {
+    text-bold: light red;
+}
+#instructions {
+    background-color: light green;
+    padding: 2px dark blue;
+}
